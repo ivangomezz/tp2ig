@@ -1256,3 +1256,201 @@ footer p {
     }
 
 }
+/* =====================================
+   PÁGINA DE TRIVIA
+===================================== */
+
+.trivia-seccion {
+    padding: 90px 10% 110px;
+}
+
+.trivia-caja {
+    max-width: 820px;
+    margin: 0 auto;
+    background-color: var(--gris);
+    border: 1px solid #333333;
+    border-top: 4px solid var(--rojo);
+    padding: 50px;
+}
+
+.trivia-caja h2 {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+.trivia-texto {
+    color: #c0bdb6;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.trivia-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.trivia-estado {
+    margin-top: 18px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--rojo);
+    font-weight: 700;
+}
+
+/* Barra superior y progreso */
+
+.trivia-barra-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.trivia-barra-superior .etiqueta {
+    margin-bottom: 0;
+}
+
+.trivia-puntos {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 14px;
+    color: var(--crema);
+}
+
+.trivia-barra-progreso {
+    width: 100%;
+    height: 4px;
+    background-color: #2c2c2c;
+    margin-bottom: 35px;
+}
+
+#trivia-barra-relleno {
+    height: 100%;
+    width: 10%;
+    background-color: var(--rojo);
+    transition: width 0.35s ease;
+}
+
+.trivia-pregunta-titulo {
+    font-size: clamp(24px, 3.5vw, 34px) !important;
+    letter-spacing: -1px !important;
+    margin-bottom: 28px !important;
+}
+
+/* Reproductor de audio */
+
+.trivia-audio {
+    background-color: var(--negro);
+    border: 1px solid #333333;
+    padding: 16px 20px;
+    margin-bottom: 28px;
+}
+
+.trivia-audio p {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--rojo);
+    margin-bottom: 10px;
+}
+
+.trivia-audio audio {
+    width: 100%;
+    height: 36px;
+}
+
+/* Botones de opciones */
+
+.trivia-opciones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.opcion-btn {
+    background-color: var(--negro);
+    border: 1px solid #444444;
+    color: var(--crema);
+    padding: 18px 20px;
+    text-align: left;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.25s, background-color 0.25s, transform 0.2s;
+}
+
+.opcion-btn:hover:not(:disabled) {
+    border-color: var(--rojo);
+    transform: translateY(-2px);
+}
+
+.opcion-btn:disabled {
+    cursor: default;
+}
+
+.opcion-btn.correcta {
+    background-color: #183522;
+    border-color: #8bd69b;
+    color: #8bd69b;
+}
+
+.opcion-btn.incorrecta {
+    background-color: #3a1818;
+    border-color: var(--rojo);
+    color: #ff8e89;
+}
+
+/* Feedback y resultado final */
+
+.trivia-feedback {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #333333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#feedback-texto {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.trivia-puntaje-final {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 46px;
+    color: var(--rojo);
+    margin-bottom: 15px;
+}
+
+.trivia-acciones-finales {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Responsive Trivia */
+
+@media (max-width: 700px) {
+    .trivia-seccion {
+        padding: 60px 6% 80px;
+    }
+
+    .trivia-caja {
+        padding: 28px 22px;
+    }
+
+    .trivia-opciones {
+        grid-template-columns: 1fr;
+    }
+}
