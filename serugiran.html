@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Charly García | Seru Giran</title>
+    <title>Charly García | Serú Girán</title>
 
     <!-- Tipografías -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,6 @@
 
     <!-- CSS propio -->
     <link rel="stylesheet" href="styles.css">
-
 </head>
 
 <body>
@@ -29,7 +28,7 @@
                 <li><a href="comienzos.html">Comienzos</a></li>
                 <li><a href="siugeneris.html">Sui Generis</a></li>
                 <li><a href="lamaquina.html">La Máquina</a></li>
-                <li><a href="serugiran.html">Serú Girán</a></li>
+                <li><a href="serugiran.html" class="activo">Serú Girán</a></li>
                 <li><a href="solista.html">Solista</a></li>
                 <li><a href="discos.html">Discografía</a></li>
             </ul>
@@ -39,5 +38,180 @@
             </div>
         </nav>
     </header>
-    
+
+    <main>
+
+        <!-- ENCABEZADO -->
+        <section class="discos-portada">
+            <p class="etiqueta">CHARLY GARCÍA / SERÚ GIRÁN</p>
+
+            <h1>LOS BEATLES<br><span>CRIOLLOS.</span></h1>
+
+            <p>
+                Virtuosismo musical, canción popular y crónica social para ponerle
+                voz a una generación en los años más oscuros de la Argentina.
+            </p>
+
+            <div class="discos-portada-numero">
+                1978 — 1982
+            </div>
+        </section>
+
+        <!-- PRESENTACIÓN -->
+        <section class="discos-intro">
+            <div>
+                <p class="etiqueta">EL SUPERGRUPO DEL ROCK NACIONAL</p>
+                <h2>EXCELENCIA INSTRUMENTAL<br>Y CRÓNICA DE ÉPOCA.</h2>
+            </div>
+
+            <p>
+                Gestada entre Búzios y Buenos Aires junto a David Lebón, Pedro Aznar y
+                Oscar Moro, Serú Girán unió cuatro talentos excepcionales en una banda
+                sin precedentes. Lo que comenzó con incomprensión crítica terminó
+                convirtiéndose en el fenómeno masivo que acompañó el desgaste de la
+                dictadura militar y marcó el pulso emocional del país.
+            </p>
+        </section>
+
+        <!-- FILTROS -->
+        <section class="explorador" id="explorador-serugiran">
+            <div class="explorador-titulo">
+                <p class="etiqueta">CRONOLOGÍA</p>
+                <h2>RECORRÉ SUS HITOS.</h2>
+            </div>
+
+            <div class="filtros-contenedor">
+                <p>FILTRAR POR EJES</p>
+
+                <div class="filtros">
+                    <button type="button" class="filtro activo" data-etapa="todos">
+                        Toda la etapa
+                    </button>
+                    <button type="button" class="filtro" data-etapa="homonimo">
+                        Inicios y Homónimo (1978)
+                    </button>
+                    <button type="button" class="filtro" data-etapa="grasa">
+                        La Grasa de las Capitales (1979)
+                    </button>
+                    <button type="button" class="filtro" data-etapa="bicicleta">
+                        Bicicleta (1980)
+                    </button>
+                    <button type="button" class="filtro" data-etapa="rural">
+                        Show de La Rural (1980)
+                    </button>
+                    <button type="button" class="filtro" data-etapa="peperina">
+                        Peperina (1981)
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERÍA DE ETAPAS -->
+        <section class="galeria-seccion">
+            <div class="galeria-encabezado">
+                <div>
+                    <p class="etiqueta">ARCHIVO BIOGRÁFICO</p>
+                    <h2>DISCOGRAFÍA Y CONTEXTO POLÍTICO.</h2>
+                </div>
+
+                <p id="cantidad-etapas">
+                    5 ETAPAS ENCONTRADAS
+                </p>
+            </div>
+
+            <!-- JavaScript genera las tarjetas acá con el estilo .disco-card -->
+            <div class="galeria-discos" id="linea-tiempo-serugiran">
+            </div>
+        </section>
+
+        <!-- HITOS CLAVE -->
+        <section class="galeria-seccion pt-0">
+            <div class="galeria-encabezado">
+                <div>
+                    <p class="etiqueta">CONCEPTOS FUNDAMENTALES</p>
+                    <h2>CLAVES DE LA ETAPA.</h2>
+                </div>
+            </div>
+
+            <div id="contenedor-hitos" class="row g-4">
+                <!-- Hitos cargados dinámicamente -->
+            </div>
+        </section>
+
+        <!-- FRASE FINAL -->
+        <section class="discos-final">
+            <p class="etiqueta">EL SIGUIENTE SALTO EVOLUTIVO</p>
+
+            <h2>ETAPA<br><span>SOLISTA.</span></h2>
+
+            <a href="solista.html">CONTINUAR A ETAPA SOLISTA ↗</a>
+        </section>
+
+        <!-- MODAL BOOTSTRAP: DETALLE DE LA ETAPA -->
+        <div
+            class="modal fade"
+            id="modalEtapa"
+            tabindex="-1"
+            aria-labelledby="modalEtapaTitulo"
+            aria-hidden="true"
+        >
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <button
+                        type="button"
+                        class="btn-cerrar"
+                        data-bs-dismiss="modal"
+                        aria-label="Cerrar"
+                    >
+                        ×
+                    </button>
+
+                    <div class="modal-body">
+                        <div class="modal-imagen">
+                            <img id="modal-etapa-img" src="" alt="">
+                        </div>
+
+                        <div class="modal-informacion">
+                            <p class="etiqueta" id="modal-etapa-subtitulo"></p>
+
+                            <h2 id="modalEtapaTitulo"></h2>
+
+                            <p id="modal-etapa-anio" class="modal-anio"></p>
+
+                            <p id="modal-etapa-texto" class="modal-descripcion"></p>
+
+                            <div class="modal-canciones">
+                                <h3>DATO CLAVE</h3>
+                                <p id="modal-etapa-dato" class="mb-0"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="index.html" class="logo">CHARLY<span>.</span></a>
+
+        <p>Un recorrido por su historia musical.</p>
+
+        <div class="footer-links">
+            <a href="contacto.html">Contacto</a>
+            <a href="creditos.html">Créditos</a>
+        </div>
+
+        <p class="copyright">
+            INFORMÁTICA GENERAL · 2026
+        </p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script propio de la sección -->
+    <script src="js/serugiran.js"></script>
 </body>
+</html>
