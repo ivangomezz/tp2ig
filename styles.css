@@ -1288,13 +1288,6 @@ footer p {
     margin-bottom: 30px;
 }
 
-.trivia-filtros {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 35px;
-}
-
 .trivia-estado {
     margin-top: 18px;
     font-size: 12px;
@@ -1302,8 +1295,6 @@ footer p {
     color: var(--rojo);
     font-weight: 700;
 }
-
-/* Barra superior y progreso */
 
 .trivia-barra-superior {
     display: flex;
@@ -1342,8 +1333,6 @@ footer p {
     margin-bottom: 28px !important;
 }
 
-/* Reproductor de audio */
-
 .trivia-audio {
     background-color: var(--negro);
     border: 1px solid #333333;
@@ -1363,8 +1352,6 @@ footer p {
     width: 100%;
     height: 36px;
 }
-
-/* Botones de opciones */
 
 .trivia-opciones {
     display: grid;
@@ -1406,8 +1393,6 @@ footer p {
     color: #ff8e89;
 }
 
-/* Feedback y resultado final */
-
 .trivia-feedback {
     margin-top: 28px;
     padding-top: 24px;
@@ -1438,8 +1423,6 @@ footer p {
     gap: 15px;
     align-items: center;
 }
-
-/* Responsive Trivia */
 
 @media (max-width: 700px) {
     .trivia-seccion {
