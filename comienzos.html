@@ -15,7 +15,6 @@
 
     <!-- CSS propio -->
     <link rel="stylesheet" href="styles.css">
-
 </head>
 
 <body>
@@ -26,7 +25,7 @@
             <a href="index.html" class="logo">CHARLY<span>.</span></a>
 
             <ul class="menu">
-                <li><a href="comienzos.html">Comienzos</a></li>
+                <li><a href="comienzos.html" class="activo">Comienzos</a></li>
                 <li><a href="siugeneris.html">Sui Generis</a></li>
                 <li><a href="lamaquina.html">La Máquina</a></li>
                 <li><a href="serugiran.html">Serú Girán</a></li>
@@ -39,5 +38,173 @@
             </div>
         </nav>
     </header>
-    
+
+    <main>
+
+        <!-- ENCABEZADO (Misma estructura que discos-portada) -->
+        <section class="discos-portada">
+            <p class="etiqueta">CHARLY GARCÍA / LOS ORÍGENES</p>
+
+            <h1>EL NIÑO DEL<br>OÍDO <span>ABSOLUTO.</span></h1>
+
+            <p>
+                De prodigio del conservatorio clásico a la revolución del rock
+                en español tras descubrir a The Beatles.
+            </p>
+
+            <div class="discos-portada-numero">
+                1951 — 1971
+            </div>
+        </section>
+
+        <!-- PRESENTACIÓN (Misma estructura que discos-intro) -->
+        <section class="discos-intro">
+            <div>
+                <p class="etiqueta">SU FORMACIÓN</p>
+                <h2>DEL PIANO CLÁSICO<br>AL ROCK NACIONAL.</h2>
+            </div>
+
+            <p>
+                Antes de llenar estadios y revolucionar la música popular argentina,
+                Carlos Alberto García Moreno se formó bajo el rigor de Chopin, Mozart y Bach.
+                El encuentro con la música beat en su adolescencia y con Nito Mestre en el colegio
+                Dámaso Centeno sentaron las bases de toda su obra posterior.
+            </p>
+        </section>
+
+        <!-- FILTROS (Misma estructura que explorador en discos.html) -->
+        <section class="explorador" id="explorador-comienzos">
+            <div class="explorador-titulo">
+                <p class="etiqueta">CRONOLOGÍA</p>
+                <h2>RECORRÉ SUS ETAPAS.</h2>
+            </div>
+
+            <div class="filtros-contenedor">
+                <p>FILTRAR POR PERÍODO</p>
+
+                <div class="filtros">
+                    <button type="button" class="filtro activo" data-etapa="todos">
+                        Toda la historia
+                    </button>
+                    <button type="button" class="filtro" data-etapa="infancia">
+                        Infancia y Conservatorio
+                    </button>
+                    <button type="button" class="filtro" data-etapa="ruptura">
+                        El quiebre Beatle
+                    </button>
+                    <button type="button" class="filtro" data-etapa="pre-sui">
+                        Rumbo a Sui Generis
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERÍA DE ETAPAS (Misma estructura que galeria-seccion) -->
+        <section class="galeria-seccion">
+            <div class="galeria-encabezado">
+                <div>
+                    <p class="etiqueta">ARCHIVO BIOGRÁFICO</p>
+                    <h2>PRIMEROS PASOS.</h2>
+                </div>
+
+                <p id="cantidad-etapas">
+                    3 ETAPAS ENCONTRADAS
+                </p>
+            </div>
+
+            <!-- JavaScript genera las tarjetas acá con el estilo .disco-card -->
+            <div class="galeria-discos" id="linea-tiempo-comienzos">
+            </div>
+        </section>
+
+        <!-- HITOS CLAVE (Adaptado a la estética limpia del sitio) -->
+        <section class="galeria-seccion pt-0">
+            <div class="galeria-encabezado">
+                <div>
+                    <p class="etiqueta">CONCEPTOS FUNDAMENTALES</p>
+                    <h2>HITOS DE SU FORMACIÓN.</h2>
+                </div>
+            </div>
+
+            <div id="contenedor-hitos" class="row g-4">
+                <!-- Hitos cargados dinámicamente -->
+            </div>
+        </section>
+
+        <!-- FRASE FINAL (Misma estructura que discos-final) -->
+        <section class="discos-final">
+            <p class="etiqueta">EL NACIMIENTO DE UNA LEYENDA</p>
+
+            <h2>EL COMIENZO DE<br>SUI <span>GENERIS.</span></h2>
+
+            <a href="siugeneris.html">CONTINUAR A SUI GENERIS ↗</a>
+        </section>
+
+        <!-- MODAL BOOTSTRAP: DETALLE DE LA ETAPA (Misma estética que #modalDisco) -->
+        <div
+            class="modal fade"
+            id="modalEtapa"
+            tabindex="-1"
+            aria-labelledby="modalEtapaTitulo"
+            aria-hidden="true"
+        >
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <button
+                        type="button"
+                        class="btn-cerrar"
+                        data-bs-dismiss="modal"
+                        aria-label="Cerrar"
+                    >
+                        ×
+                    </button>
+
+                    <div class="modal-body">
+                        <div class="modal-imagen">
+                            <img id="modal-etapa-img" src="" alt="">
+                        </div>
+
+                        <div class="modal-informacion">
+                            <p class="etiqueta" id="modal-etapa-subtitulo"></p>
+
+                            <h2 id="modalEtapaTitulo"></h2>
+
+                            <p id="modal-etapa-anio" class="modal-anio"></p>
+
+                            <p id="modal-etapa-texto" class="modal-descripcion"></p>
+
+                            <div class="modal-canciones">
+                                <h3>DATO CLAVE</h3>
+                                <p id="modal-etapa-dato" class="mb-0"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER (Idéntico al de discos.html) -->
+    <footer>
+        <a href="index.html" class="logo">CHARLY<span>.</span></a>
+
+        <p>Un recorrido por su historia musical.</p>
+
+        <div class="footer-links">
+            <a href="contacto.html">Contacto</a>
+            <a href="creditos.html">Créditos</a>
+        </div>
+
+        <p class="copyright">
+            INFORMÁTICA GENERAL · 2026
+        </p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script propio de la sección -->
+    <script src="js/comienzos.js"></script>
 </body>
+</html>
