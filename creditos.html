@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Charly García | Creditos</title>
+    <title>Charly García | Créditos</title>
 
     <!-- Tipografías -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,6 @@
 
     <!-- CSS propio -->
     <link rel="stylesheet" href="styles.css">
-
 </head>
 
 <body>
@@ -32,6 +31,7 @@
                 <li><a href="serugiran.html">Serú Girán</a></li>
                 <li><a href="solista.html">Solista</a></li>
                 <li><a href="discos.html">Discografía</a></li>
+                <li><a href="trivia.html">Trivia</a></li>
             </ul>
 
             <div class="menu-extra">
@@ -39,5 +39,103 @@
             </div>
         </nav>
     </header>
-    
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contacto-contenedor">
+
+        <section class="contacto-intro">
+            <p class="etiqueta">INFORMÁTICA GENERAL 2026 / UNA</p>
+            <h1>CRÉDITOS<span>.</span></h1>
+            <p class="contacto-descripcion">
+                Información académica, integrantes, tecnologías utilizadas y fuentes
+                externas del sitio web dedicado a la obra de Charly García.
+            </p>
+        </section>
+
+        <!-- TARJETA PRINCIPAL DE INFORMACIÓN -->
+        <section class="contacto-formulario">
+
+            <div class="formulario-encabezado">
+                <h2>SOBRE EL PROYECTO</h2>
+                <p>
+                    Trabajo Práctico Integrador · Informática General 2026 —
+                    Departamento de Artes Multimediales, Universidad Nacional de las Artes (UNA).
+                </p>
+            </div>
+
+            <!-- CÁTEDRA -->
+            <div class="campo-formulario creditos-seccion">
+                <label>CÁTEDRA</label>
+                <ul class="creditos-lista">
+                    <li>Valeria Drelichman</li>
+                    <li>Pedro Paleo</li>
+                    <li>Leonardo Nadel</li>
+                    <li>Norma Morales</li>
+                </ul>
+            </div>
+
+            <!-- INTEGRANTES -->
+            <div class="campo-formulario creditos-seccion">
+                <label>INTEGRANTES</label>
+                <ul class="creditos-lista">
+                    <li>Joaquín Francisco Fernández</li>
+                    <li>Brisa Albornoz</li>
+                </ul>
+            </div>
+
+            <!-- API PÚBLICA Y RECURSOS TÉCNICOS -->
+            <div class="campo-formulario creditos-seccion">
+                <label>API PÚBLICA Y FUENTES DE DATOS</label>
+                <ul class="creditos-lista">
+                    <li>
+                        <strong>iTunes Search API (Apple):</strong> Utilizada en la sección <em>Trivia</em> para consultar de forma asíncrona (<code>fetch</code> con <code>async/await</code>) álbumes, años de lanzamiento y fragmentos de audio de Sui Generis, La Máquina de Hacer Pájaros, Serú Girán y Charly García solista.
+                    </li>
+                    <li>
+                        <strong>Archivo discográfico:</strong> Selección de portadas, reseñas y canciones destacadas de su trayectoria (1972–1987).
+                    </li>
+                </ul>
+            </div>
+
+            <!-- TECNOLOGÍAS -->
+            <div class="campo-formulario creditos-seccion">
+                <label>TECNOLOGÍAS Y HERRAMIENTAS</label>
+                <ul class="creditos-lista">
+                    <li>HTML5, CSS3 y JavaScript (ES6+)</li>
+                    <li>Bootstrap 5.3 (sistema de grillas y ventanas modales)</li>
+                    <li>Google Fonts: <em>Archivo Black</em> y <em>DM Sans</em></li>
+                </ul>
+            </div>
+
+            <!-- CIERRE -->
+            <div class="campo-formulario creditos-cierre">
+                <p class="creditos-gracias">
+                    ¡Gracias por visitar nuestro sitio web!
+                </p>
+            </div>
+
+            <!-- BOTÓN DE REGRESO -->
+            <a href="index.html" class="boton-enviar text-decoration-none d-inline-flex align-items-center justify-content-center">
+                VOLVER AL INICIO <span>→</span>
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER (unificado con el resto del sitio) -->
+    <footer>
+        <a href="index.html" class="logo">CHARLY<span>.</span></a>
+        <p>Un recorrido por su historia musical.</p>
+
+        <div class="footer-links">
+            <a href="contacto.html">Contacto</a>
+            <a href="creditos.html">Créditos</a>
+        </div>
+
+        <p class="copyright">
+            INFORMÁTICA GENERAL · 2026
+        </p>
+    </footer>
+
 </body>
+</html>

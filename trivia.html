@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charly García | Trivia</title>
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">CHARLY<span>.</span></a>
+
+            <ul class="menu">
+                <li><a href="comienzos.html">Comienzos</a></li>
+                <li><a href="siugeneris.html">Sui Generis</a></li>
+                <li><a href="lamaquina.html">La Máquina</a></li>
+                <li><a href="serugiran.html">Serú Girán</a></li>
+                <li><a href="solista.html">Solista</a></li>
+                <li><a href="discos.html">Discografía</a></li>
+                <li><a href="trivia.html">Trivia</a></li>
+            </ul>
+
+            <div class="menu-extra">
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PORTADA DE LA TRIVIA -->
+        <section class="discos-portada">
+            <p class="etiqueta">DESAFÍO MUSICAL · API EN VIVO</p>
+            <h1>¿CUÁNTO SABÉS<br>DE <span>CHARLY?</span></h1>
+            <p>
+                Poné a prueba tu oído y tu memoria sobre Sui Generis,
+                La Máquina de Hacer Pájaros, Serú Girán y su etapa solista.
+            </p>
+            <div class="discos-portada-numero">
+                10 PREGUNTAS
+            </div>
+        </section>
+
+        <!-- CONTENEDOR PRINCIPAL DEL JUEGO -->
+        <section class="trivia-seccion">
+
+            <!-- PANTALLA 1: INICIO / CARGA DE API -->
+            <div id="trivia-inicio" class="trivia-caja">
+                <p class="etiqueta">MODO DE JUEGO</p>
+                <h2>REGLAS DEL DESAFÍO.</h2>
+                <p class="trivia-texto">
+                    La aplicación consulta en tiempo real la discografía oficial mediante
+                    la API de iTunes para generar preguntas aleatorias sobre álbumes,
+                    años de lanzamiento, etapas y fragmentos de audio.
+                </p>
+
+                <button id="btn-iniciar" class="boton-principal" type="button">
+                    COMENZAR TRIVIA ↗
+                </button>
+                <p id="estado-api" class="trivia-estado"></p>
+            </div>
+
+            <!-- PANTALLA 2: PREGUNTA EN CURSO -->
+            <div id="trivia-juego" class="trivia-caja" style="display: none;">
+                <div class="trivia-barra-superior">
+                    <span id="trivia-progreso" class="etiqueta">PREGUNTA 1 / 10</span>
+                    <span id="trivia-puntaje" class="trivia-puntos">PUNTAJE: 0</span>
+                </div>
+
+                <div class="trivia-barra-progreso">
+                    <div id="trivia-barra-relleno"></div>
+                </div>
+
+                <span id="pregunta-categoria" class="disco-etapa">ETAPA</span>
+                <h2 id="pregunta-texto" class="trivia-pregunta-titulo"></h2>
+
+                <!-- Reproductor opcional cuando la pregunta incluye audio de la API -->
+                <div id="pregunta-audio-contenedor" class="trivia-audio" style="display: none;">
+                    <p>ESCUCHÁ EL FRAGMENTO:</p>
+                    <audio id="pregunta-audio" controls></audio>
+                </div>
+
+                <!-- Opciones -->
+                <div id="trivia-opciones" class="trivia-opciones"></div>
+
+                <!-- Feedback inmediato -->
+                <div id="trivia-feedback" class="trivia-feedback" style="display: none;">
+                    <p id="feedback-texto"></p>
+                    <button id="btn-siguiente" class="boton-principal" type="button">
+                        SIGUIENTE PREGUNTA ↗
+                    </button>
+                </div>
+            </div>
+
+            <!-- PANTALLA 3: RESULTADO FINAL -->
+            <div id="trivia-resultado" class="trivia-caja" style="display: none;">
+                <p class="etiqueta">RESULTADO FINAL</p>
+                <h2 id="resultado-titulo"></h2>
+                <p id="resultado-puntaje" class="trivia-puntaje-final"></p>
+                <p id="resultado-mensaje" class="trivia-texto"></p>
+
+                <div class="trivia-acciones-finales">
+                    <button id="btn-reiniciar" class="boton-principal" type="button">
+                        JUGAR DE NUEVO ↻
+                    </button>
+                    <a href="discos.html" class="filtro">EXPLORAR DISCOGRAFÍA</a>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="index.html" class="logo">CHARLY<span>.</span></a>
+        <p>Un recorrido por su historia musical.</p>
+
+        <div class="footer-links">
+            <a href="contacto.html">Contacto</a>
+            <a href="creditos.html">Créditos</a>
+        </div>
+
+        <p class="copyright">
+            INFORMÁTICA GENERAL · 2026
+        </p>
+    </footer>
+
+    <!-- JavaScript propio -->
+    <script src="js/trivia.js"></script>
+
+</body>
+</html>
