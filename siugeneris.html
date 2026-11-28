@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Charly García | Siu Generis</title>
+    <title>Charly García | Sui Generis</title>
 
     <!-- Tipografías -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,6 @@
 
     <!-- CSS propio -->
     <link rel="stylesheet" href="styles.css">
-
 </head>
 
 <body>
@@ -27,7 +26,7 @@
 
             <ul class="menu">
                 <li><a href="comienzos.html">Comienzos</a></li>
-                <li><a href="siugeneris.html">Sui Generis</a></li>
+                <li><a href="siugeneris.html" class="activo">Sui Generis</a></li>
                 <li><a href="lamaquina.html">La Máquina</a></li>
                 <li><a href="serugiran.html">Serú Girán</a></li>
                 <li><a href="solista.html">Solista</a></li>
@@ -39,5 +38,173 @@
             </div>
         </nav>
     </header>
-    
+
+    <main>
+
+        <!-- ENCABEZADO -->
+        <section class="discos-portada">
+            <p class="etiqueta">CHARLY GARCÍA / SUI GENERIS</p>
+
+            <h1>LA VOZ DE TODA<br>UNA <span>GENERACIÓN.</span></h1>
+
+            <p>
+                Del folk acústico que conquistó a los adolescentes argentinos
+                a la despedida histórica en el Luna Park.
+            </p>
+
+            <div class="discos-portada-numero">
+                1972 — 1975
+            </div>
+        </section>
+
+        <!-- PRESENTACIÓN -->
+        <section class="discos-intro">
+            <div>
+                <p class="etiqueta">EL DÚO FUNDAMENTAL</p>
+                <h2>EL FOLK URBANO<br>QUE MASIFICÓ EL ROCK.</h2>
+            </div>
+
+            <p>
+                Junto a Nito Mestre, Charly García transformó las canciones de fogón
+                en himnos generacionales. Con letras sensibles, ironía adolescente y
+                melodías inolvidables, Sui Generis rompió la barrera del underground
+                para convertirse en el primer gran fenómeno masivo del rock nacional.
+            </p>
+        </section>
+
+        <!-- FILTROS -->
+        <section class="explorador" id="explorador-suigeneris">
+            <div class="explorador-titulo">
+                <p class="etiqueta">CRONOLOGÍA</p>
+                <h2>RECORRÉ SUS ETAPAS.</h2>
+            </div>
+
+            <div class="filtros-contenedor">
+                <p>FILTRAR POR HITOS</p>
+
+                <div class="filtros">
+                    <button type="button" class="filtro activo" data-etapa="todos">
+                        Toda la historia
+                    </button>
+                    <button type="button" class="filtro" data-etapa="vida">
+                        Vida (1972)
+                    </button>
+                    <button type="button" class="filtro" data-etapa="confesiones">
+                        Confesiones de Invierno (1973)
+                    </button>
+                    <button type="button" class="filtro" data-etapa="adios">
+                        Adiós Sui Generis (1975)
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERÍA DE ETAPAS -->
+        <section class="galeria-seccion">
+            <div class="galeria-encabezado">
+                <div>
+                    <p class="etiqueta">ARCHIVO BIOGRÁFICO</p>
+                    <h2>DEBUT, CONSAGRACIÓN Y ADIÓS.</h2>
+                </div>
+
+                <p id="cantidad-etapas">
+                    3 ETAPAS ENCONTRADAS
+                </p>
+            </div>
+
+            <!-- JavaScript genera las tarjetas acá con el estilo .disco-card -->
+            <div class="galeria-discos" id="linea-tiempo-suigeneris">
+            </div>
+        </section>
+
+        <!-- HITOS CLAVE -->
+        <section class="galeria-seccion pt-0">
+            <div class="galeria-encabezado">
+                <div>
+                    <p class="etiqueta">CONCEPTOS FUNDAMENTALES</p>
+                    <h2>CLAVES DEL FENÓMENO.</h2>
+                </div>
+            </div>
+
+            <div id="contenedor-hitos" class="row g-4">
+                <!-- Hitos cargados dinámicamente -->
+            </div>
+        </section>
+
+        <!-- FRASE FINAL -->
+        <section class="discos-final">
+            <p class="etiqueta">EL SIGUIENTE SALTO EVOLUTIVO</p>
+
+            <h2>LA MÁQUINA DE<br>HACER <span>PÁJAROS.</span></h2>
+
+            <a href="lamaquina.html">CONTINUAR A LA MÁQUINA ↗</a>
+        </section>
+
+        <!-- MODAL BOOTSTRAP: DETALLE DE LA ETAPA -->
+        <div
+            class="modal fade"
+            id="modalEtapa"
+            tabindex="-1"
+            aria-labelledby="modalEtapaTitulo"
+            aria-hidden="true"
+        >
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <button
+                        type="button"
+                        class="btn-cerrar"
+                        data-bs-dismiss="modal"
+                        aria-label="Cerrar"
+                    >
+                        ×
+                    </button>
+
+                    <div class="modal-body">
+                        <div class="modal-imagen">
+                            <img id="modal-etapa-img" src="" alt="">
+                        </div>
+
+                        <div class="modal-informacion">
+                            <p class="etiqueta" id="modal-etapa-subtitulo"></p>
+
+                            <h2 id="modalEtapaTitulo"></h2>
+
+                            <p id="modal-etapa-anio" class="modal-anio"></p>
+
+                            <p id="modal-etapa-texto" class="modal-descripcion"></p>
+
+                            <div class="modal-canciones">
+                                <h3>DATO CLAVE</h3>
+                                <p id="modal-etapa-dato" class="mb-0"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="index.html" class="logo">CHARLY<span>.</span></a>
+
+        <p>Un recorrido por su historia musical.</p>
+
+        <div class="footer-links">
+            <a href="contacto.html">Contacto</a>
+            <a href="creditos.html">Créditos</a>
+        </div>
+
+        <p class="copyright">
+            INFORMÁTICA GENERAL · 2026
+        </p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script propio de la sección -->
+    <script src="js/suigeneris.js"></script>
 </body>
+</html>
